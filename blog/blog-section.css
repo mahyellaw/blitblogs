@@ -20,12 +20,12 @@
     font-family: fontContent;
     font-size: 1.75em;
     color: #afa077;
-    text-align: justify;
 }
 
 .blog-content {
     text-indent: 2rem;
     font-size: 1.5rem;
+    text-align: justify;
 }
 
 @media (max-width: 30rem) {
