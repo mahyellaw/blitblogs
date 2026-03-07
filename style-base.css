@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(#01332cae, #000000), center / cover no-repeat url(https://engineering.grab.com/img/one-small-step-closer-to-containerising-service-binaries/cover.png);
+    font-family: fontContent;
+    color: #afa077;
+}
+
+@font-face {
+    font-family: fontDisplay;
+    src: url("font/Oxanium-ExtraBold.ttf");
+}
+
+@font-face {    
+    font-family: fontContent;
+    src: url("font/Oxanium-Light.ttf");
+}

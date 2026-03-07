@@ -1,0 +1,23 @@
+.home-section {
+    padding: 8rem 0 11rem 0;
+    background: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), center / cover no-repeat url(https://i.pinimg.com/1200x/84/52/5c/84525c567ae78c8e0a1dbd31804065d1.jpg);
+    box-shadow: inset 0 0 4rem #014d43;
+}
+
+.home-content {
+    font-family: fontContent;
+    font-size: 4rem;
+    color: #afa077;
+    text-align: center;
+    justify-content: center;
+}
+
+@media (max-width: 30rem) {
+    .home-section {
+        padding: 4rem 1rem 6rem 1rem;
+    }
+
+    .home-content {
+        font-size: 1.25rem; 
+    }
+}

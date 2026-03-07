@@ -1,0 +1,33 @@
+.div-navtabs {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+
+.nav-btn, .nav-h1 {
+    align-self: center;
+    padding: 0 1rem 0 1rem;
+    font-family: fontDisplay;
+    font-size: 1.75rem;
+    color: #afa077;
+    text-shadow: 0px 3px #3f7b71;
+    text-align: center;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.nav-btn:hover {
+    color: #fefec8;
+    text-decoration: none;
+}
+
+.nav-btn:active {
+    color: #3f7b71;
+    text-decoration: none;
+}
+
+@media (max-width: 55rem) {
+    .nav-btn, .nav-h1 {
+        font-size: 2rem;
+    }
+}

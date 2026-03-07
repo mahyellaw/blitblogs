@@ -1,0 +1,44 @@
+.blog-section {
+    display: inline-block;
+    margin: 0.5rem 2rem;
+    padding: 2rem 4rem 10rem 4rem;
+}
+
+.blog-banner {
+    height: 360px;
+    background: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), center / cover no-repeat url(https://i.pinimg.com/1200x/7a/08/d2/7a08d2895f50b77c100113720c7b3e20.jpg);
+    box-shadow: inset 0 0 4rem #014d43;
+}
+
+.blog-conclusion-banner {
+        height: 360px;
+    background: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), center / cover no-repeat url(https://i.pinimg.com/736x/b6/f8/28/b6f8289d65743bb9c216704883e94ac5.jpg);
+    box-shadow: inset 0 0 4rem #014d43;
+}
+
+.blog-title, .blog-content {
+    font-family: fontContent;
+    font-size: 1.75em;
+    color: #afa077;
+    text-align: left;
+}
+
+.blog-content {
+    text-indent: 2rem;
+    font-size: 1.5rem;
+}
+
+@media (max-width: 30rem) {
+    .blog-section {
+        margin: 0.5rem 1rem;
+        padding: 0.1rem 1rem;
+    }
+
+    .blog-title {
+        font-size: 1.5rem;
+    } 
+
+    .blog-content {
+        font-size: 1.25rem; 
+    }
+}

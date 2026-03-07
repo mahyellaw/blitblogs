@@ -1,0 +1,21 @@
+.div-social-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.div-social-links a {
+    opacity: 100%;
+    transition: 0.3s;
+}
+
+.div-social-links a:hover {
+    opacity: 50%;
+}
+
+@media (max-width: 50rem) {
+    .div-social-links {
+        gap: 0.85rem;
+    }
+}

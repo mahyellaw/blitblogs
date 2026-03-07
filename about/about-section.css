@@ -1,0 +1,32 @@
+.about-section {
+    display: inline-block;
+    margin: 0.5rem 2rem;
+    padding: 2rem 4rem 4rem 4rem;
+}
+
+.about-title, .about-content {
+    font-family: fontContent;
+    font-size: 1.75em;
+    color: #afa077;
+    text-align: left;
+}
+
+.about-content {
+    text-indent: 2rem;
+    font-size: 1.5rem;
+}
+
+@media (max-width: 30rem) {
+    .about-section {
+        margin: 0.5rem 1rem;
+        padding: 0.1rem 1rem;
+    }
+
+    .about-title {
+        font-size: 1.5rem;
+    } 
+
+    .about-content {
+        font-size: 1.25rem; 
+    }
+}
